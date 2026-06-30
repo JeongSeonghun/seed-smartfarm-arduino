@@ -9,11 +9,11 @@
 #define BT_RXD    8     // HC-06 TXD → Arduino 8
 #define BT_TXD    9     // HC-06 RXD → Arduino 9
 
-#define LED_R     2
-#define LED_G     3
-#define LED_B     4
-#define PUMP_PIN  5     // 릴레이 IN 핀 (수도펌프)
-#define FAN_PIN   6     // 릴레이 IN 핀 (팬)
+#define LED_R     4
+#define LED_G     5
+#define LED_B     6
+#define PUMP_PIN  2     // 릴레이 IN 핀 (수도펌프)
+#define FAN_PIN   3     // 릴레이 IN 핀 (팬)
 
 // ── 객체 ─────────────────────────────────────────────────────────
 DHT dht(DHTPIN, DHTTYPE);
